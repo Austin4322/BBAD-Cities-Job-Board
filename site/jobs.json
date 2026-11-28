@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T19:42:11.641Z",
-  "count": 31,
+  "updatedAt": "2026-11-28T18:32:49.491Z",
+  "count": 30,
   "newIds": [],
   "jobs": [
     {
@@ -450,21 +450,6 @@
       "cityId": "bhm",
       "remote": true,
       "role": "Engineering",
-      "blurb": "",
-      "earlyCareer": false
-    },
-    {
-      "id": "gh-salesloft-8289957",
-      "title": "Senior Salesforce Business Systems Administrator",
-      "company": "Salesloft",
-      "location": "United States, Remote",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8289957",
-      "postedAt": "2026-10-28T16:37:12-04:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": true,
-      "role": "Sales",
       "blurb": "",
       "earlyCareer": false
     }
