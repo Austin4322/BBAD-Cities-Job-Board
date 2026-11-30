@@ -1,8 +1,40 @@
 {
-  "updatedAt": "2026-11-29T18:55:32.650Z",
-  "count": 30,
-  "newIds": [],
+  "updatedAt": "2026-11-30T23:46:02.064Z",
+  "count": 27,
+  "newIds": [
+    "gh-salesloft-8403492"
+  ],
   "jobs": [
+    {
+      "id": "gh-fleetio-5308396007",
+      "title": "Associate Customer Support Specialist",
+      "company": "Fleetio",
+      "location": "Remote - USA, CAN",
+      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5308396007",
+      "postedAt": "2026-11-30T15:22:08-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "bhm",
+      "remote": true,
+      "role": "Operations",
+      "blurb": "",
+      "earlyCareer": true
+    },
+    {
+      "id": "gh-salesloft-8403492",
+      "title": "Customer Success Manager ",
+      "company": "Salesloft",
+      "location": "United States, Remote",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=8403492",
+      "postedAt": "2026-11-30T08:18:31-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": true,
+      "role": "Operations",
+      "blurb": "",
+      "earlyCareer": true
+    },
     {
       "id": "gh-salesloft-8384271",
       "title": "Regional Vice President, Enterprise Account Management",
@@ -32,36 +64,6 @@
       "role": "Product",
       "blurb": "",
       "earlyCareer": false
-    },
-    {
-      "id": "gh-fleetio-5308609007",
-      "title": "Implementation Manager - Enterprise",
-      "company": "Fleetio",
-      "location": "Remote - USA",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5308609007",
-      "postedAt": "2026-11-25T09:01:16-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Other",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-fleetio-5308396007",
-      "title": "Associate Customer Support Specialist",
-      "company": "Fleetio",
-      "location": "Remote - USA, CAN",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5308396007",
-      "postedAt": "2026-11-25T07:32:17-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Operations",
-      "blurb": "",
-      "earlyCareer": true
     },
     {
       "id": "gh-stockx-8923935002",
@@ -184,36 +186,6 @@
       "earlyCareer": false
     },
     {
-      "id": "gh-fleetio-5284437007",
-      "title": "Senior Security Operations Engineer",
-      "company": "Fleetio",
-      "location": "Remote - USA, CAN, MEX",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5284437007",
-      "postedAt": "2026-11-17T16:35:03-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Engineering",
-      "blurb": "",
-      "earlyCareer": false
-    },
-    {
-      "id": "gh-stockx-8933535002",
-      "title": "Senior Transportation Analyst",
-      "company": "StockX",
-      "location": "Detroit, MI",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8933535002",
-      "postedAt": "2026-11-17T11:26:57-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "det",
-      "remote": false,
-      "role": "Data",
-      "blurb": "",
-      "earlyCareer": false
-    },
-    {
       "id": "gh-stockx-8933524002",
       "title": "Paid Marketing Specialist",
       "company": "StockX",
@@ -225,21 +197,6 @@
       "cityId": "det",
       "remote": false,
       "role": "Growth & Marketing",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-stockx-8940502002",
-      "title": "Night Shift Interim Team Captain, Operations and Supply Chain",
-      "company": "StockX",
-      "location": "Douglasville, GA",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8940502002",
-      "postedAt": "2026-11-16T09:56:26-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": false,
-      "role": "Operations",
       "blurb": "",
       "earlyCareer": true
     },
