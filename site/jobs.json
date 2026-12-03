@@ -1,12 +1,40 @@
 {
-  "updatedAt": "2026-12-02T08:19:00.590Z",
-  "count": 27,
+  "updatedAt": "2026-12-03T12:58:17.506Z",
+  "count": 26,
   "newIds": [
-    "gh-calendly-8646568002",
-    "gh-calendly-8790919002",
-    "gh-fleetio-5313608007"
+    "gh-salesloft-8114019"
   ],
   "jobs": [
+    {
+      "id": "gh-fleetio-5055046007",
+      "title": "Outbound Sales Development Manager",
+      "company": "Fleetio",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5055046007",
+      "postedAt": "2026-12-02T16:28:17-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "bhm",
+      "remote": true,
+      "role": "Sales",
+      "blurb": "",
+      "earlyCareer": true
+    },
+    {
+      "id": "gh-salesloft-8114019",
+      "title": "Financial Analyst",
+      "company": "Salesloft",
+      "location": "Atlanta, Georgia",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=8114019",
+      "postedAt": "2026-12-02T15:15:38-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": false,
+      "role": "Data",
+      "blurb": "",
+      "earlyCareer": true
+    },
     {
       "id": "gh-stockx-8923935002",
       "title": "Seasonal Operations Specialist - Night Shift",
@@ -111,21 +139,6 @@
       "role": "Other",
       "blurb": "",
       "earlyCareer": true
-    },
-    {
-      "id": "gh-fleetio-5309413007",
-      "title": "Staff Product Manager, Parts",
-      "company": "Fleetio",
-      "location": "Remote - USA, CAN, MEX",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5309413007",
-      "postedAt": "2026-11-25T11:00:51-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Product",
-      "blurb": "",
-      "earlyCareer": false
     },
     {
       "id": "gh-salesloft-8404246",
@@ -278,21 +291,6 @@
       "earlyCareer": true
     },
     {
-      "id": "gh-fleetio-5055046007",
-      "title": "Outbound Sales Development Manager",
-      "company": "Fleetio",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5055046007",
-      "postedAt": "2026-11-12T12:07:28-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Sales",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
       "id": "gh-stockx-8931427002",
       "title": "Team Lead, Operations and Supply Chain",
       "company": "StockX",
@@ -396,21 +394,6 @@
       "role": "Engineering",
       "blurb": "",
       "earlyCareer": true
-    },
-    {
-      "id": "gh-fleetio-5282141007",
-      "title": "Senior Software Engineer, Developer Enablement",
-      "company": "Fleetio",
-      "location": "Remote - USA, CAN, MEX",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5282141007",
-      "postedAt": "2026-11-02T17:10:13-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Engineering",
-      "blurb": "",
-      "earlyCareer": false
     }
   ]
 }
