@@ -1,12 +1,7 @@
 {
-  "updatedAt": "2026-12-04T19:29:17.054Z",
-  "count": 25,
-  "newIds": [
-    "gh-stockx-8750635002",
-    "gh-salesloft-8403492",
-    "gh-salesloft-8411429",
-    "gh-salesloft-8282666"
-  ],
+  "updatedAt": "2026-12-05T18:59:04.261Z",
+  "count": 23,
+  "newIds": [],
   "jobs": [
     {
       "id": "gh-stockx-8923935002",
@@ -350,36 +345,6 @@
       "cityId": "bhm",
       "remote": true,
       "role": "Sales",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-stockx-8931427002",
-      "title": "Team Lead, Operations and Supply Chain",
-      "company": "StockX",
-      "location": "Douglasville, GA",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8931427002",
-      "postedAt": "2026-11-05T12:29:26-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": false,
-      "role": "Operations",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-fleetio-5285239007",
-      "title": "Associate Proposals Consultant",
-      "company": "Fleetio",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5285239007",
-      "postedAt": "2026-11-04T16:06:58-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Other",
       "blurb": "",
       "earlyCareer": true
     }
