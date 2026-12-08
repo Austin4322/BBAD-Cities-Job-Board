@@ -1,10 +1,41 @@
 {
-  "updatedAt": "2026-12-08T00:05:45.768Z",
-  "count": 21,
+  "updatedAt": "2026-12-08T22:07:08.661Z",
+  "count": 22,
   "newIds": [
-    "gh-fleetio-5266895007"
+    "gh-salesloft-8440091",
+    "gh-salesloft-8386104"
   ],
   "jobs": [
+    {
+      "id": "gh-salesloft-8386104",
+      "title": "Senior GTM Engineer",
+      "company": "Salesloft",
+      "location": "United States, Remote",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=8386104",
+      "postedAt": "2026-12-08T13:50:05-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": true,
+      "role": "Engineering",
+      "blurb": "",
+      "earlyCareer": false
+    },
+    {
+      "id": "gh-salesloft-8440091",
+      "title": "Principal Revenue Enablement Manager",
+      "company": "Salesloft",
+      "location": "United States, Remote",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=8440091",
+      "postedAt": "2026-12-08T11:59:43-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": true,
+      "role": "Other",
+      "blurb": "",
+      "earlyCareer": false
+    },
     {
       "id": "gh-fleetio-5266895007",
       "title": "Inbound Sales Development Representative",
@@ -107,21 +138,6 @@
       "cityId": "atl",
       "remote": false,
       "role": "Data",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-fleetio-5313608007",
-      "title": "Talent Acquisition Partner, GTM & Corporate",
-      "company": "Fleetio",
-      "location": "Remote - USA",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5313608007",
-      "postedAt": "2026-12-01T19:59:13-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Design",
       "blurb": "",
       "earlyCareer": true
     },
