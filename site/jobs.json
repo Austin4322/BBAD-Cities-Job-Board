@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-08T22:07:08.661Z",
-  "count": 22,
+  "updatedAt": "2026-12-10T01:09:08.957Z",
+  "count": 23,
   "newIds": [
-    "gh-salesloft-8440091",
-    "gh-salesloft-8386104"
+    "gh-stockx-8979078002"
   ],
   "jobs": [
+    {
+      "id": "gh-stockx-8979078002",
+      "title": "Senior Software Engineer, iOS - Discovery, Research & Catalog",
+      "company": "StockX",
+      "location": "Detroit, MI",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8979078002",
+      "postedAt": "2026-12-09T14:41:47-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "det",
+      "remote": false,
+      "role": "Engineering",
+      "blurb": "",
+      "earlyCareer": false
+    },
     {
       "id": "gh-salesloft-8386104",
       "title": "Senior GTM Engineer",
