@@ -1,17 +1,45 @@
 {
-  "updatedAt": "2026-12-10T01:09:08.957Z",
-  "count": 23,
-  "newIds": [
-    "gh-stockx-8979078002"
-  ],
+  "updatedAt": "2026-12-11T03:57:30.032Z",
+  "count": 22,
+  "newIds": [],
   "jobs": [
+    {
+      "id": "gh-calendly-8728555002",
+      "title": "Staff Product Manager, AI Assistant",
+      "company": "Calendly",
+      "location": "San Francisco (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
+      "postedAt": "2026-12-10T20:20:20-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": false,
+      "role": "Product",
+      "blurb": "",
+      "earlyCareer": false
+    },
+    {
+      "id": "gh-calendly-8790919002",
+      "title": "Senior Manager, Product Security",
+      "company": "Calendly",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
+      "postedAt": "2026-12-10T20:18:51-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": true,
+      "role": "Engineering",
+      "blurb": "",
+      "earlyCareer": false
+    },
     {
       "id": "gh-stockx-8979078002",
       "title": "Senior Software Engineer, iOS - Discovery, Research & Catalog",
       "company": "StockX",
       "location": "Detroit, MI",
       "url": "https://job-boards.greenhouse.io/stockx/jobs/8979078002",
-      "postedAt": "2026-12-09T14:41:47-05:00",
+      "postedAt": "2026-12-10T13:37:19-05:00",
       "source": "Greenhouse",
       "salary": "",
       "cityId": "det",
@@ -156,21 +184,6 @@
       "earlyCareer": true
     },
     {
-      "id": "gh-calendly-8790919002",
-      "title": "Senior Manager, Product Security",
-      "company": "Calendly",
-      "location": "Remote - US",
-      "url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
-      "postedAt": "2026-12-01T15:02:55-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": true,
-      "role": "Engineering",
-      "blurb": "",
-      "earlyCareer": false
-    },
-    {
       "id": "gh-fleetio-5308396007",
       "title": "Associate Customer Support Specialist",
       "company": "Fleetio",
@@ -199,36 +212,6 @@
       "role": "Other",
       "blurb": "",
       "earlyCareer": true
-    },
-    {
-      "id": "gh-salesloft-8404246",
-      "title": "Senior Corporate Accountant - Tax",
-      "company": "Salesloft",
-      "location": "United States, Remote",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8404246",
-      "postedAt": "2026-11-23T14:58:18-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": true,
-      "role": "Other",
-      "blurb": "",
-      "earlyCareer": false
-    },
-    {
-      "id": "gh-calendly-8728555002",
-      "title": "Staff Product Manager, AI Assistant",
-      "company": "Calendly",
-      "location": "San Francisco (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
-      "postedAt": "2026-11-19T19:11:16-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": false,
-      "role": "Product",
-      "blurb": "",
-      "earlyCareer": false
     },
     {
       "id": "gh-stockx-8928207002",
