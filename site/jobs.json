@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-11T03:57:30.032Z",
-  "count": 22,
-  "newIds": [],
+  "updatedAt": "2026-12-12T03:48:07.358Z",
+  "count": 23,
+  "newIds": [
+    "gh-fleetio-5217902007"
+  ],
   "jobs": [
+    {
+      "id": "gh-fleetio-5217902007",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Fleetio",
+      "location": "Remote - USA, CAN, MEX",
+      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5217902007",
+      "postedAt": "2026-12-11T10:55:55-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "bhm",
+      "remote": true,
+      "role": "Engineering",
+      "blurb": "",
+      "earlyCareer": false
+    },
     {
       "id": "gh-calendly-8728555002",
       "title": "Staff Product Manager, AI Assistant",
