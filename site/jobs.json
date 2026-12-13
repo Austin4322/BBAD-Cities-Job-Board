@@ -1,9 +1,7 @@
 {
-  "updatedAt": "2026-12-12T03:48:07.358Z",
-  "count": 23,
-  "newIds": [
-    "gh-fleetio-5217902007"
-  ],
+  "updatedAt": "2026-12-13T02:25:18.863Z",
+  "count": 22,
+  "newIds": [],
   "jobs": [
     {
       "id": "gh-fleetio-5217902007",
@@ -334,21 +332,6 @@
       "role": "Sales",
       "blurb": "",
       "earlyCareer": false
-    },
-    {
-      "id": "gh-fleetio-4758147007",
-      "title": "Outbound Sales Development Representative",
-      "company": "Fleetio",
-      "location": "Remote - USA",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/4758147007",
-      "postedAt": "2026-11-12T12:09:13-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Sales",
-      "blurb": "",
-      "earlyCareer": true
     }
   ]
 }
