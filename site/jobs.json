@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T02:25:18.863Z",
-  "count": 22,
+  "updatedAt": "2026-12-14T02:13:12.703Z",
+  "count": 21,
   "newIds": [],
   "jobs": [
     {
@@ -317,21 +317,6 @@
       "role": "Engineering",
       "blurb": "",
       "earlyCareer": true
-    },
-    {
-      "id": "gh-salesloft-8384845",
-      "title": "Head of Channel Sales & Alliances",
-      "company": "Salesloft",
-      "location": "United States, Remote",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8384845",
-      "postedAt": "2026-11-13T14:19:25-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": true,
-      "role": "Sales",
-      "blurb": "",
-      "earlyCareer": false
     }
   ]
 }
