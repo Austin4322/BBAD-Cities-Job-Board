@@ -1,28 +1,8 @@
 {
-  "updatedAt": "2026-12-16T20:04:47.789Z",
-  "count": 29,
-  "newIds": [
-    "gh-fleetio-5265778007",
-    "gh-fleetio-5329167007",
-    "gh-stockx-8750569002",
-    "gh-stockx-8986135002"
-  ],
+  "updatedAt": "2026-12-17T16:58:23.793Z",
+  "count": 28,
+  "newIds": [],
   "jobs": [
-    {
-      "id": "gh-fleetio-5329167007",
-      "title": "Senior Analytics Engineer, GTM",
-      "company": "Fleetio",
-      "location": "Remote - USA, CAN, MEX",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5329167007",
-      "postedAt": "2026-12-16T15:04:21-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Engineering",
-      "blurb": "",
-      "earlyCareer": false
-    },
     {
       "id": "gh-fleetio-5265778007",
       "title": "Partner Development Manager",
