@@ -1,8 +1,55 @@
 {
-  "updatedAt": "2026-12-17T16:58:23.793Z",
-  "count": 28,
-  "newIds": [],
+  "updatedAt": "2026-12-18T16:30:43.916Z",
+  "count": 29,
+  "newIds": [
+    "gh-salesloft-7991573"
+  ],
   "jobs": [
+    {
+      "id": "gh-fleetio-5327805007",
+      "title": "Senior Product Engineer, Parts",
+      "company": "Fleetio",
+      "location": "Remote - USA, CAN, MEX",
+      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5327805007",
+      "postedAt": "2026-12-18T10:33:00-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "bhm",
+      "remote": true,
+      "role": "Engineering",
+      "blurb": "",
+      "earlyCareer": false
+    },
+    {
+      "id": "gh-salesloft-8477659",
+      "title": "Content Marketing Manager ",
+      "company": "Salesloft",
+      "location": "United States, Remote",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=8477659",
+      "postedAt": "2026-12-17T16:06:50-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": true,
+      "role": "Growth & Marketing",
+      "blurb": "",
+      "earlyCareer": true
+    },
+    {
+      "id": "gh-salesloft-7991573",
+      "title": "Senior Commercial Account Manager",
+      "company": "Salesloft",
+      "location": "United States, Remote",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=7991573",
+      "postedAt": "2026-12-17T15:24:59-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": true,
+      "role": "Other",
+      "blurb": "",
+      "earlyCareer": false
+    },
     {
       "id": "gh-fleetio-5265778007",
       "title": "Partner Development Manager",
@@ -60,21 +107,6 @@
       "cityId": "atl",
       "remote": false,
       "role": "Operations",
-      "blurb": "",
-      "earlyCareer": false
-    },
-    {
-      "id": "gh-fleetio-5327805007",
-      "title": "Senior Product Engineer, Parts",
-      "company": "Fleetio",
-      "location": "Remote - USA, CAN, MEX",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5327805007",
-      "postedAt": "2026-12-15T15:56:23-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Engineering",
       "blurb": "",
       "earlyCareer": false
     },
@@ -150,21 +182,6 @@
       "cityId": "det",
       "remote": false,
       "role": "Engineering",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-salesloft-8477659",
-      "title": "Content Marketing Manager ",
-      "company": "Salesloft",
-      "location": "United States, Remote",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8477659",
-      "postedAt": "2026-12-14T16:00:47-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": true,
-      "role": "Growth & Marketing",
       "blurb": "",
       "earlyCareer": true
     },
