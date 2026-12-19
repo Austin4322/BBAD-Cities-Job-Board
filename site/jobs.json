@@ -1,10 +1,41 @@
 {
-  "updatedAt": "2026-12-18T16:30:43.916Z",
-  "count": 29,
+  "updatedAt": "2026-12-19T15:37:51.092Z",
+  "count": 27,
   "newIds": [
-    "gh-salesloft-7991573"
+    "gh-salesloft-8106373",
+    "gh-stockx-8928202002"
   ],
   "jobs": [
+    {
+      "id": "gh-salesloft-8114019",
+      "title": "Financial Analyst",
+      "company": "Salesloft",
+      "location": "Atlanta, Georgia",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=8114019",
+      "postedAt": "2026-12-18T17:33:19-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": false,
+      "role": "Data",
+      "blurb": "",
+      "earlyCareer": true
+    },
+    {
+      "id": "gh-salesloft-8106373",
+      "title": "Financial Analyst ",
+      "company": "Salesloft",
+      "location": "United States, Remote",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=8106373",
+      "postedAt": "2026-12-18T17:18:21-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": true,
+      "role": "Data",
+      "blurb": "",
+      "earlyCareer": true
+    },
     {
       "id": "gh-fleetio-5327805007",
       "title": "Senior Product Engineer, Parts",
@@ -216,12 +247,12 @@
       "earlyCareer": true
     },
     {
-      "id": "gh-stockx-8923935002",
-      "title": "Seasonal Operations Specialist - Night Shift",
+      "id": "gh-stockx-8928202002",
+      "title": "Seasonal Operations Specialist",
       "company": "StockX",
       "location": "Douglasville, GA",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8923935002",
-      "postedAt": "2026-12-14T15:50:24-05:00",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8928202002",
+      "postedAt": "2026-12-14T15:50:30-05:00",
       "source": "Greenhouse",
       "salary": "",
       "cityId": "atl",
@@ -231,15 +262,15 @@
       "earlyCareer": true
     },
     {
-      "id": "gh-stockx-8750569002",
-      "title": "Seasonal Operations Specialist",
+      "id": "gh-stockx-8923935002",
+      "title": "Seasonal Operations Specialist - Night Shift",
       "company": "StockX",
-      "location": "Detroit, MI",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8750569002",
-      "postedAt": "2026-12-14T15:50:18-05:00",
+      "location": "Douglasville, GA",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8923935002",
+      "postedAt": "2026-12-14T15:50:24-05:00",
       "source": "Greenhouse",
       "salary": "",
-      "cityId": "det",
+      "cityId": "atl",
       "remote": false,
       "role": "Operations",
       "blurb": "",
@@ -366,21 +397,6 @@
       "earlyCareer": true
     },
     {
-      "id": "gh-salesloft-8114019",
-      "title": "Financial Analyst",
-      "company": "Salesloft",
-      "location": "Atlanta, Georgia",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8114019",
-      "postedAt": "2026-12-02T15:15:38-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": false,
-      "role": "Data",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
       "id": "gh-salesloft-8384271",
       "title": "Regional Vice President, Enterprise Account Management",
       "company": "Salesloft",
@@ -394,51 +410,6 @@
       "role": "Other",
       "blurb": "",
       "earlyCareer": true
-    },
-    {
-      "id": "gh-fleetio-5254640007",
-      "title": "Regional Sales Manager, Mid-Market",
-      "company": "Fleetio",
-      "location": "Remote - USA",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5254640007",
-      "postedAt": "2026-11-18T14:01:01-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Sales",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-fleetio-5184846007",
-      "title": "Account Executive, SMB",
-      "company": "Fleetio",
-      "location": "Remote - USA",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5184846007",
-      "postedAt": "2026-11-18T13:55:54-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Sales",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-salesloft-8123080",
-      "title": "Enterprise Account Director",
-      "company": "Salesloft",
-      "location": "United States, Remote",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8123080",
-      "postedAt": "2026-11-18T11:50:10-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": true,
-      "role": "Other",
-      "blurb": "",
-      "earlyCareer": false
     }
   ]
 }
