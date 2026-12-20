@@ -1,9 +1,8 @@
 {
-  "updatedAt": "2026-12-19T15:37:51.092Z",
+  "updatedAt": "2026-12-20T15:53:16.142Z",
   "count": 27,
   "newIds": [
-    "gh-salesloft-8106373",
-    "gh-stockx-8928202002"
+    "gh-stockx-8750569002"
   ],
   "jobs": [
     {
@@ -247,21 +246,6 @@
       "earlyCareer": true
     },
     {
-      "id": "gh-stockx-8928202002",
-      "title": "Seasonal Operations Specialist",
-      "company": "StockX",
-      "location": "Douglasville, GA",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8928202002",
-      "postedAt": "2026-12-14T15:50:30-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": false,
-      "role": "Operations",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
       "id": "gh-stockx-8923935002",
       "title": "Seasonal Operations Specialist - Night Shift",
       "company": "StockX",
@@ -271,6 +255,21 @@
       "source": "Greenhouse",
       "salary": "",
       "cityId": "atl",
+      "remote": false,
+      "role": "Operations",
+      "blurb": "",
+      "earlyCareer": true
+    },
+    {
+      "id": "gh-stockx-8750569002",
+      "title": "Seasonal Operations Specialist",
+      "company": "StockX",
+      "location": "Detroit, MI",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8750569002",
+      "postedAt": "2026-12-14T15:50:18-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "det",
       "remote": false,
       "role": "Operations",
       "blurb": "",
