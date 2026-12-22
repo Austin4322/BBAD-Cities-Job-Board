@@ -1,7 +1,9 @@
 {
-  "updatedAt": "2026-12-21T19:58:29.502Z",
+  "updatedAt": "2026-12-22T17:44:54.330Z",
   "count": 23,
-  "newIds": [],
+  "newIds": [
+    "gh-stockx-8986150002"
+  ],
   "jobs": [
     {
       "id": "gh-salesloft-8114019",
@@ -75,6 +77,21 @@
       "cityId": "bhm",
       "remote": true,
       "role": "Other",
+      "blurb": "",
+      "earlyCareer": true
+    },
+    {
+      "id": "gh-stockx-8986150002",
+      "title": "Team Lead, Operations and Supply Chain",
+      "company": "StockX",
+      "location": "Douglasville, GA",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8986150002",
+      "postedAt": "2026-12-16T12:21:20-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": false,
+      "role": "Operations",
       "blurb": "",
       "earlyCareer": true
     },
@@ -182,21 +199,6 @@
       "role": "Engineering",
       "blurb": "",
       "earlyCareer": false
-    },
-    {
-      "id": "gh-stockx-8931427002",
-      "title": "Team Lead, Operations and Supply Chain",
-      "company": "StockX",
-      "location": "Douglasville, GA",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8931427002",
-      "postedAt": "2026-12-14T15:51:19-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": false,
-      "role": "Operations",
-      "blurb": "",
-      "earlyCareer": true
     },
     {
       "id": "gh-stockx-8750569002",
