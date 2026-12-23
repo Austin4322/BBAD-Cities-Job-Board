@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-22T17:44:54.330Z",
+  "updatedAt": "2026-12-23T17:38:41.189Z",
   "count": 23,
   "newIds": [
-    "gh-stockx-8986150002"
+    "gh-salesloft-8509815",
+    "gh-stockx-8931427002"
   ],
   "jobs": [
+    {
+      "id": "gh-salesloft-8509815",
+      "title": "Senior Director, Commercial Account Management",
+      "company": "Salesloft",
+      "location": "United States, Remote",
+      "url": "https://www.salesloft.com/company/careers?gh_jid=8509815",
+      "postedAt": "2026-12-22T15:11:37-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": true,
+      "role": "Other",
+      "blurb": "",
+      "earlyCareer": false
+    },
     {
       "id": "gh-salesloft-8114019",
       "title": "Financial Analyst",
@@ -81,21 +97,6 @@
       "earlyCareer": true
     },
     {
-      "id": "gh-stockx-8986150002",
-      "title": "Team Lead, Operations and Supply Chain",
-      "company": "StockX",
-      "location": "Douglasville, GA",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8986150002",
-      "postedAt": "2026-12-16T12:21:20-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": false,
-      "role": "Operations",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
       "id": "gh-stockx-8986135002",
       "title": "Team Leader, Verification and Quality Assurance",
       "company": "StockX",
@@ -137,21 +138,6 @@
       "cityId": "atl",
       "remote": false,
       "role": "Operations",
-      "blurb": "",
-      "earlyCareer": false
-    },
-    {
-      "id": "gh-fleetio-5309413007",
-      "title": "Staff Product Manager, Parts",
-      "company": "Fleetio",
-      "location": "Remote - USA, CAN, MEX",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5309413007",
-      "postedAt": "2026-12-15T15:35:31-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Product",
       "blurb": "",
       "earlyCareer": false
     },
@@ -199,6 +185,21 @@
       "role": "Engineering",
       "blurb": "",
       "earlyCareer": false
+    },
+    {
+      "id": "gh-stockx-8931427002",
+      "title": "Team Lead, Operations and Supply Chain",
+      "company": "StockX",
+      "location": "Douglasville, GA",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8931427002",
+      "postedAt": "2026-12-14T15:51:19-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": false,
+      "role": "Operations",
+      "blurb": "",
+      "earlyCareer": true
     },
     {
       "id": "gh-stockx-8750569002",
