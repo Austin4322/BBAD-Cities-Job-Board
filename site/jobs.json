@@ -1,10 +1,7 @@
 {
-  "updatedAt": "2026-12-23T17:38:41.189Z",
-  "count": 23,
-  "newIds": [
-    "gh-salesloft-8509815",
-    "gh-stockx-8931427002"
-  ],
+  "updatedAt": "2026-12-24T17:28:19.217Z",
+  "count": 20,
+  "newIds": [],
   "jobs": [
     {
       "id": "gh-salesloft-8509815",
@@ -142,21 +139,6 @@
       "earlyCareer": false
     },
     {
-      "id": "gh-stockx-8750635002",
-      "title": "Seasonal Sneaker Verification Expert",
-      "company": "StockX",
-      "location": "Detroit, MI",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8750635002",
-      "postedAt": "2026-12-14T16:39:11-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "det",
-      "remote": false,
-      "role": "Other",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
       "id": "gh-stockx-8942720002",
       "title": "Software Engineer (Front End)",
       "company": "StockX",
@@ -196,21 +178,6 @@
       "source": "Greenhouse",
       "salary": "",
       "cityId": "atl",
-      "remote": false,
-      "role": "Operations",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-stockx-8750569002",
-      "title": "Seasonal Operations Specialist",
-      "company": "StockX",
-      "location": "Detroit, MI",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8750569002",
-      "postedAt": "2026-12-14T15:50:18-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "det",
       "remote": false,
       "role": "Operations",
       "blurb": "",
@@ -288,21 +255,6 @@
       "cityId": "atl",
       "remote": true,
       "role": "Engineering",
-      "blurb": "",
-      "earlyCareer": false
-    },
-    {
-      "id": "gh-salesloft-8440091",
-      "title": "Principal Revenue Enablement Manager",
-      "company": "Salesloft",
-      "location": "United States, Remote",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8440091",
-      "postedAt": "2026-12-08T11:59:43-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": true,
-      "role": "Other",
       "blurb": "",
       "earlyCareer": false
     },
