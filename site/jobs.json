@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T17:25:11.601Z",
-  "count": 20,
+  "updatedAt": "2026-12-26T16:41:23.093Z",
+  "count": 19,
   "newIds": [],
   "jobs": [
     {
@@ -285,21 +285,6 @@
       "cityId": "bhm",
       "remote": true,
       "role": "Sales",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-salesloft-8384271",
-      "title": "Regional Vice President, Enterprise Account Management",
-      "company": "Salesloft",
-      "location": "United States, Remote",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8384271",
-      "postedAt": "2026-11-25T12:58:47-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": true,
-      "role": "Other",
       "blurb": "",
       "earlyCareer": true
     }
