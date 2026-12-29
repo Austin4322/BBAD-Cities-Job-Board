@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-28T21:13:06.573Z",
+  "updatedAt": "2026-12-29T18:20:59.188Z",
   "count": 19,
-  "newIds": [],
+  "newIds": [
+    "gh-stockx-8986150002"
+  ],
   "jobs": [
+    {
+      "id": "gh-stockx-8986135002",
+      "title": "Team Leader, Verification and Quality Assurance",
+      "company": "StockX",
+      "location": "Douglasville, GA",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8986135002",
+      "postedAt": "2026-12-29T12:14:32-05:00",
+      "source": "Greenhouse",
+      "salary": "",
+      "cityId": "atl",
+      "remote": false,
+      "role": "Other",
+      "blurb": "",
+      "earlyCareer": true
+    },
     {
       "id": "gh-salesloft-8509815",
       "title": "Senior Director, Commercial Account Management",
@@ -94,17 +111,17 @@
       "earlyCareer": true
     },
     {
-      "id": "gh-stockx-8986135002",
-      "title": "Team Leader, Verification and Quality Assurance",
+      "id": "gh-stockx-8986150002",
+      "title": "Team Lead, Operations and Supply Chain",
       "company": "StockX",
       "location": "Douglasville, GA",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8986135002",
-      "postedAt": "2026-12-16T12:20:52-05:00",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8986150002",
+      "postedAt": "2026-12-16T12:21:20-05:00",
       "source": "Greenhouse",
       "salary": "",
       "cityId": "atl",
       "remote": false,
-      "role": "Other",
+      "role": "Operations",
       "blurb": "",
       "earlyCareer": true
     },
@@ -167,21 +184,6 @@
       "role": "Engineering",
       "blurb": "",
       "earlyCareer": false
-    },
-    {
-      "id": "gh-stockx-8931427002",
-      "title": "Team Lead, Operations and Supply Chain",
-      "company": "StockX",
-      "location": "Douglasville, GA",
-      "url": "https://job-boards.greenhouse.io/stockx/jobs/8931427002",
-      "postedAt": "2026-12-14T15:51:19-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "atl",
-      "remote": false,
-      "role": "Operations",
-      "blurb": "",
-      "earlyCareer": true
     },
     {
       "id": "gh-stockx-8816805002",
