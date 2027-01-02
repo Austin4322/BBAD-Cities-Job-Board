@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T18:36:05.979Z",
-  "count": 19,
+  "updatedAt": "2027-01-02T17:10:23.959Z",
+  "count": 18,
   "newIds": [],
   "jobs": [
     {
@@ -265,21 +265,6 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/fleetio/jobs/5266895007",
       "postedAt": "2026-12-07T14:09:23-05:00",
-      "source": "Greenhouse",
-      "salary": "",
-      "cityId": "bhm",
-      "remote": true,
-      "role": "Sales",
-      "blurb": "",
-      "earlyCareer": true
-    },
-    {
-      "id": "gh-fleetio-5055046007",
-      "title": "Outbound Sales Development Manager",
-      "company": "Fleetio",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5055046007",
-      "postedAt": "2026-12-02T16:28:17-05:00",
       "source": "Greenhouse",
       "salary": "",
       "cityId": "bhm",
